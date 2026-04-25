@@ -1,0 +1,16 @@
+{
+  "WorkspaceID": "dv.ws.e0739f85-6c8f-41da-b944-64544bb0985f",
+  "RepoID": "dv.repo.fdb16a18-9a9f-4420-8ee2-408225a4067e",
+  "Path": "D:\\Unreal Projects\\NEATCity",
+  "AccountID": "Google_117703556936478916498",
+  "BranchID": "dv.branch.1",
+  "BranchName": "main",
+  "CommitID": "dv.commit.5",
+  "Paused": false,
+  "ShouldDownload": false,
+  "RepoName": "NEATCity",
+  "PauseReason": "Network error - retrying automatically",
+  "ReadOnly": false,
+  "DigestMethod": "sha1",
+  "OrganizationTier": "UNKNOWN"
+}
